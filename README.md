@@ -224,4 +224,4 @@ For questions or issues, please create an issue in the GitHub repository or cont
 
 ---
 
-**Built with ❤️ using Java and open
+**Built with ❤️ using Java and open source technologies**
